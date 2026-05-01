@@ -23,8 +23,19 @@ A full-stack machine learning web application that detects fraudulent transactio
 * Achieved high ROC-AUC score
 * Focused on recall for fraud detection
 
+## ▶️ How to Run
+
+```bash
+pip install -r requirements.txt
+python app.py
+```
+
+Then open:
+http://127.0.0.1:5000/
+
 ## 📌 Future Improvements
 
+* Deploy on cloud (Render/AWS)
 * Add dashboard analytics
 * Improve feature engineering
 
